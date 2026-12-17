@@ -6,6 +6,7 @@ pnpm = "12"
 rclone = "latest"
 uv = "latest"
 zoxide = "latest"
+lazygit = "latest"
 
 [tasks.apt-up]
 run = "sudo apt update && apt list --upgradable && sudo apt upgrade"
