@@ -1,3 +1,6 @@
+" Diable .netrwhist
+let g:netrw_dirhistmax = 0
+
 filetype on
 syntax on
 

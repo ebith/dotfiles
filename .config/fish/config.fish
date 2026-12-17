@@ -26,10 +26,14 @@ end
 # Suppress welcome message
 set fish_greeting
 
+# Vim
 set -x EDITOR vim
 
 # Alias
 alias wget='wget --no-hsts'
+
+# mise:  jdx/mise: dev tools, env vars, task runner - https://github.com/jdx/mise
+mise activate fish | source
 
 # Starship: Cross-Shell Prompt - https://starship.rs/
 starship init fish | source
@@ -72,5 +76,10 @@ function tmux_switch_prefix
   end
 end
 
-# mise:  jdx/mise: dev tools, env vars, task runner - https://github.com/jdx/mise
-mise activate fish | source
+
+# pnpm
+set -gx PNPM_HOME '/home/ebith/.local/share/pnpm'
+if test "$PATH[1]" != "$PNPM_HOME/bin"
+  set -gx PATH "$PNPM_HOME/bin" $PATH
+end
+# pnpm end

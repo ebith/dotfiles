@@ -1,0 +1,17 @@
+[tools]
+gh = "latest"
+ghq = "latest"
+node = "26"
+pnpm = "12"
+rclone = "latest"
+uv = "latest"
+zoxide = "latest"
+
+[tasks.apt-up]
+run = "sudo apt update && apt list --upgradable && sudo apt upgrade"
+
+[tasks.raspi-disable_overlayfs]
+run = "sudo raspi-config nonint disable_overlayfs && sudo systemctl reboot"
+
+[tasks.raspi-enable_overlayfs]
+run = "sudo raspi-config nonint enable_overlayfs && sudo systemctl reboot"
