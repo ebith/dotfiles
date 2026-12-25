@@ -21,6 +21,7 @@
 [core]
   editor = vim
   pager = delta
+	autocrlf = input
 [push]
   default = simple
 [rebase]
