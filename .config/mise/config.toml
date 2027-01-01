@@ -16,3 +16,7 @@ run = "sudo raspi-config nonint disable_overlayfs && sudo systemctl reboot"
 
 [tasks.raspi-enable_overlayfs]
 run = "sudo raspi-config nonint enable_overlayfs && sudo systemctl reboot"
+
+[tasks.dsh-up]
+run = "cd ~/ghq/github.com/shiguredo/deepseek-harness && git pull && pnpm install --frozen-lockfile && npm run build:artifacts && systemctl --user restart dsh-web"
+run_windows = "cd ~/ghq/github.com/shiguredo/deepseek-harness && git pull && pnpm install --frozen-lockfile && npm run build:artifacts"
